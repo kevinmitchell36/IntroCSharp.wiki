@@ -10,3 +10,6 @@ If I wanted to print something to the console, I need write `System.Console.Writ
 
 ## Structure 
 Much of C# is written using code block designated by braces {} surrounding the code to be executed. Code is written inside a method which will be inside of a class. Parentheses are used to list parameters that are used when calling a method. A namespace is used to group related classes together. 
+
+## The Main method
+The importance of the Main method is to serve as the entry point to our console program.
